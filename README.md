@@ -3,7 +3,7 @@
     YOUR_LINKEDIN_ID       -> the part after linkedin.com/in/
     YOUR_CODEFORCES_HANDLE -> your Codeforces handle
     YOUR_CODECHEF_HANDLE   -> your CodeChef handle
-  Keep the animated SVGs in an "assets" folder next to this file.
+  Keep the SVG files in an "assets" folder next to this file.
   ============================================================ -->
 
 <div align="center">
@@ -34,27 +34,15 @@ I’m a CSE student interested in programming, problem-solving, and exploring ho
 ## Languages and tools
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,c,html,css,git,github,vscode,linux,windows&theme=dark" alt="C++, C, HTML, CSS, Git, GitHub, VS Code, Linux, Windows" />
+  <img src="assets/tools.svg" alt="Languages: C++, C, HTML, CSS. Tools: VS Code, Git, GitHub. Environment: Windows, Linux (exploring)." width="100%" />
 </div>
-
-<br/>
-
-| | |
-|:--|:--|
-| **Languages** | C++, C, HTML, CSS |
-| **Tools** | VS Code, Git, GitHub |
-| **Environment** | Windows, Linux (exploring) |
 
 ---
 
 ## Beyond the code
 
 <div align="center">
-
-| 🎌 Anime | 📚 Books | 🔬 Science and tech | 🚀 Space |
-|:--:|:--:|:--:|:--:|
-| Good stories, big worlds | Always one in progress | How things work | Looking up at the stars |
-
+  <img src="assets/beyond.svg" alt="Beyond the code: anime, books, science and tech, space" width="100%" />
 </div>
 
 ---
@@ -62,9 +50,9 @@ I’m a CSE student interested in programming, problem-solving, and exploring ho
 ## Find me around the web
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/bishal-chakrabarty"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://codeforces.com/profile/Shadownova_01"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
-  <a href="https://www.codechef.com/users/Shadownova_01"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_ID"><img src="assets/link-linkedin.svg" alt="LinkedIn" width="220" /></a>
+  <a href="https://codeforces.com/profile/YOUR_CODEFORCES_HANDLE"><img src="assets/link-codeforces.svg" alt="Codeforces" width="220" /></a>
+  <a href="https://www.codechef.com/users/YOUR_CODECHEF_HANDLE"><img src="assets/link-codechef.svg" alt="CodeChef" width="220" /></a>
 </div>
 
 <br/>
