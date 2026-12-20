@@ -50,9 +50,9 @@ I’m a CSE student interested in programming, problem-solving, and exploring ho
 ## Find me around the web
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_ID"><img src="assets/link-linkedin.svg" alt="LinkedIn" width="220" /></a>
-  <a href="https://codeforces.com/profile/YOUR_CODEFORCES_HANDLE"><img src="assets/link-codeforces.svg" alt="Codeforces" width="220" /></a>
-  <a href="https://www.codechef.com/users/YOUR_CODECHEF_HANDLE"><img src="assets/link-codechef.svg" alt="CodeChef" width="220" /></a>
+  <a href="https://www.linkedin.com/in/bishal-chakrabarty"><img src="assets/link-linkedin.svg" alt="LinkedIn" width="220" /></a>
+  <a href="https://codeforces.com/profile/Shadownova_01"><img src="assets/link-codeforces.svg" alt="Codeforces" width="220" /></a>
+  <a href="https://www.codechef.com/users/Shadownova_01"><img src="assets/link-codechef.svg" alt="CodeChef" width="220" /></a>
 </div>
 
 <br/>
